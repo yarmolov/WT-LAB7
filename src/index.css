@@ -1,0 +1,13 @@
+/* index.css — глобальный reset, безопасный вариант */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #fff;
+  color: #000;
+}
